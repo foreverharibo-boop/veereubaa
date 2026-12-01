@@ -58,7 +58,7 @@ const body = index.slice(index.indexOf('async function translateOutputText('), i
 let minimal = true;
 const env = {
     verbaServer: { hasPendingGeneration: () => false },
-    settings: {}, normalizedCharacterNameLocks: () => [], segmentSource,
+    settings: {}, effectiveNameLocks: () => [], segmentSource,
     minimalOutputEnabled: () => minimal,
     translateMinimalOutput: async prepared => prepared,
     requestSegments: () => {}, buildSourceMap: () => [], reviewFinalEnglish: () => {}, reviewFinalBilingual: () => {},
