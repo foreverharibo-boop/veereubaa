@@ -394,7 +394,7 @@
 .verba-deep-name-lock-manager-content {
     display: grid;
     gap: 8px;
-    padding: 0 9px 9px;
+    padding: 14px 9px 9px;
     border-top: 1px solid color-mix(in srgb, var(--verba-deep-border) 45%, transparent);
 }
 
@@ -3078,7 +3078,7 @@
 
 #verba-deep-settings .verba-deep-name-lock-manager-content {
     gap: 5px;
-    padding: 0 6px 6px;
+    padding: 14px 6px 6px;
 }
 
 #verba-deep-settings .verba-deep-name-lock-manager-content > .verba-deep-help:first-child {
