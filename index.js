@@ -1,4 +1,4 @@
-import { createPendingInputOriginal, saveInputOriginal, syncInputOriginalDisplay, hasInputOriginalDisplay } from './input-original.js?v=4';
+import { createPendingInputOriginal, saveInputOriginal, syncInputOriginalDisplay, hasInputOriginalDisplay } from './input-original.js?v=5';
 import { normalizedTranslationMaxTokens } from './output-tokens.js';
 import { createSecondTranslationAttempt } from './second-translation-diagnostics.js';
 import { exportDebugText } from './debug-export.js';
@@ -84,7 +84,7 @@ import {
 } from './core.js';
 
 const EXTENSION_KEY = 'verba-deep';
-const EXTENSION_VERSION = '0.6.123';
+const EXTENSION_VERSION = '0.6.124';
 // Keep this in sync with the shared server manifest for the verba-deep engine.
 const SERVER_ENGINE_VERSION = '0.6.119';
 const DEVELOPER_ACCESS_CODE = '130918';
